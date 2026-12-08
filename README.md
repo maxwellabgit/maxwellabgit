@@ -11,14 +11,10 @@
 
 ### Experience
 **WriteHuman** (Nov 2024 – Present)
-- Built the API and serving infrastructure from scratch; it now serves 15M+ tokens/day via the API and ~8-10M tokens/day via the web app.
-- Trained WriteHuman's AI detector and stood up its serving infrastructure.
-- Handled the migration from Bubble to Supabase.
-- Set up the AWS infrastructure, then did the same on Lambda.
+- Built the API and serving infrastructure from scratch; it now serves 15M+ tokens/day via the API and ~8-10M tokens/day via the web app, and trained WriteHuman's AI detector and stood up its serving infrastructure.
 
 **Barbaricum** (Jan 2024 – Nov 2024)
-- Worked out a highly complex async Python data transfer into a WAP application.
-- Worked directly with customers and collaborated across teams.
+- Complex async Python data transfer into a WAP application.
 
 **Booz Allen Hamilton** (Sep 2022 – Jan 2024)
 - Data Engineer: Python, SQL, Databricks.
